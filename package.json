@@ -1,0 +1,24 @@
+{
+  "name": "agent-oracle",
+  "version": "1.0.0",
+  "description": "AI 预言机 - AI-Powered Oracle System",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js",
+    "agent": "node agent/index.js",
+    "frontend": "cd frontend && npm run dev"
+  },
+  "keywords": ["ai", "agent", "oracle", "data", "web3", "chainlink"],
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "@chainlink/contracts": "^0.8.0",
+    "ethers": "^6.9.0",
+    "openai": "^4.20.0"
+  }
+}
